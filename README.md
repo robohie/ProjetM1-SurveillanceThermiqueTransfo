@@ -72,9 +72,3 @@ Les essais devront viser les critères suivants, sous réserve de validation fin
 - coupure du transformateur en 2 secondes ou moins à partir de `Tcritique` ;
 - notification de l'opérateur dans un délai compatible avec le cahier des charges ;
 - consignation des résultats dans un compte rendu d'essais.
-
-## Sécurité
-
-Les essais sur le réseau doivent être réalisés uniquement sur banc sécurisé, par du personnel qualifié et avec des protections adaptées. La coupure électrique, l'alimentation auxiliaire, les fusibles, les isolations galvaniques et les dispositifs de protection indépendants du logiciel doivent être validés avant toute mise sous tension.
-
-Le logiciel ne doit jamais se substituer à un thermostat ou à un dispositif de sécurité indépendant. Les essais initiaux doivent être effectués à très basse tension et avec des seuils abaissés.
